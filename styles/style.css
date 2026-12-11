@@ -3,7 +3,7 @@
   display: grid;
   grid-template-columns: 1fr min-content 1fr;
   align-items: center;
-  padding: 92px 50px 96px;
+  padding: 96px 50px 92px;
 }
 
 .header__links-list {
@@ -47,6 +47,7 @@
 
 .header__address {
   justify-self: end;
+  width: 240px;
 }
 
 /* Затемнение (оверлей) для обложки и карточек */
@@ -74,7 +75,7 @@
   display: flex;
   flex-direction: column;
   gap: 20px;
-  margin-bottom: 106px;
+  margin-bottom: 130px;
   font-weight: 700;
   font-size: 100px;
   line-height: 1.15;
@@ -104,9 +105,8 @@
   position: relative;
   z-index: 2;
   display: flex;
-  justify-content: flex-end;
+  justify-content: space-between;
   align-items: center;
-  gap: 79px;
 }
 
 .cover__description-text {
@@ -130,7 +130,7 @@
 
 /* Секция Лоты */
 .lots {
-  padding: 180px 24px 155px;
+  padding: 184px 24px 120px;
 }
 
 .lots__heading {
@@ -217,7 +217,7 @@
   display: grid;
   grid-template-columns: 334px 1fr;
   gap: 25px;
-  padding: 0 24px 180px;
+  padding: 35px 24px 180px;
 }
 
 .about__logo {
@@ -247,9 +247,12 @@
   display: flex;
   flex-direction: column;
   gap: 24px;
-  max-width: 690px;
   font-size: 20px;
   line-height: 1.2;
+}
+
+.about__text p:last-child {
+  max-width: 682px;
 }
 
 /* Подвал */
@@ -257,7 +260,7 @@
   display: grid;
   grid-template-columns: 1fr min-content 1fr;
   align-items: start;
-  padding: 0 50px 82px;
+  padding: 4px 50px 82px;
 }
 
 .footer__menu-list {
