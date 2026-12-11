@@ -1,3 +1,4 @@
+/* Шапка */
 .header {
   display: grid;
   grid-template-columns: 1fr min-content 1fr;
@@ -95,10 +96,6 @@
   text-align: right;
 }
 
-.letter-spacing-extended {
-  letter-spacing: 0.6em;
-}
-
 .no-letter-spacing {
   letter-spacing: 0;
 }
@@ -133,7 +130,7 @@
 
 /* Секция Лоты */
 .lots {
-  padding: 180px 24px 120px;
+  padding: 180px 24px 155px;
 }
 
 .lots__heading {
@@ -220,7 +217,7 @@
   display: grid;
   grid-template-columns: 334px 1fr;
   gap: 25px;
-  padding: 35px 24px 180px;
+  padding: 0 24px 180px;
 }
 
 .about__logo {
@@ -239,7 +236,7 @@
 }
 
 .about__title {
-  margin: 100px 0;
+  margin: 101px 0 100px;
   font-weight: 700;
   font-size: 40px;
   line-height: normal;
@@ -250,6 +247,7 @@
   display: flex;
   flex-direction: column;
   gap: 24px;
+  max-width: 690px;
   font-size: 20px;
   line-height: 1.2;
 }
